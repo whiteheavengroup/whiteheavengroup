@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1400" viewBox="0 0 1200 1400" role="img" aria-label="Whiteheaven Group. One Group. Six Businesses. Every Solution. E-commerce, Technologies, FMCG, Events and Exhibitions, Interior and Furniture, Corporate Gifting.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1740" viewBox="0 0 1200 1740" role="img" aria-label="Whiteheaven Group. One Group. Six Businesses. Every Solution. E-commerce, Technologies, FMCG, Events and Exhibitions, Interior and Furniture, Corporate Gifting. Contact: whiteheavengroup.com, whiteheavengroups@gmail.com, WhatsApp +91 90160 02198 and +91 70439 00697.">
   <defs>
     <radialGradient id="glow" cx="600" cy="170" r="560" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#D4AF6A" stop-opacity="0.16"/>
@@ -30,7 +30,7 @@
       <stop offset="0" stop-color="#D4AF6A"/>
       <stop offset="1" stop-color="#D4AF6A" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="shape"><path d="M0 22A22 22 0 0 1 22 0H1178A22 22 0 0 1 1200 22V1400H0Z"/></clipPath>
+    <clipPath id="shape"><rect width="1200" height="1740" rx="22"/></clipPath>
   </defs>
   <style>
     .serif { font-family: 'Didot', 'Bodoni 72', 'Playfair Display', Georgia, 'Times New Roman', serif; }
@@ -49,10 +49,12 @@
     .desc { fill: #A29E94; font-size: 16px; }
     .k { fill: #D4AF6A; font-size: 12px; letter-spacing: 5px; }
     .t { fill: #F3EEE3; font-size: 26px; }
+    .shine { animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
   </style>
 
   <g clip-path="url(#shape)">
-    <rect width="1200" height="1400" fill="#0C0C11"/>
+    <rect width="1200" height="1740" fill="#0C0C11"/>
     <rect width="1200" height="400" fill="url(#glow)"/>
 
     <g class="ring" fill="none" stroke="#D4AF6A">
@@ -159,6 +161,31 @@
       <text class="sans desc" x="1000" y="1344">Solutions built for businesses</text>
       <text class="sans desc" x="1000" y="1367">and consumers alike.</text>
     </g>
+    <!-- ============ CONTACT ============ -->
+    <rect x="0" y="1410" width="1200" height="1" fill="#D4AF6A" fill-opacity="0.18"/>
+    <rect x="299.5" y="1440" width="1" height="70" fill="url(#vline)"/>
+    <rect x="599.5" y="1440" width="1" height="70" fill="url(#vline)"/>
+    <rect x="899.5" y="1440" width="1" height="70" fill="url(#vline)"/>
+    <g text-anchor="middle">
+      <text class="sans k" x="150" y="1464">WEBSITE</text>
+      <text class="serif" x="150" y="1498" font-size="20" fill="#F3EEE3">whiteheavengroup.com</text>
+      <text class="sans k" x="450" y="1464">EMAIL</text>
+      <text class="serif" x="450" y="1498" font-size="16" fill="#F3EEE3">whiteheavengroups@gmail.com</text>
+      <text class="sans k" x="750" y="1464">WHATSAPP</text>
+      <text class="serif" x="750" y="1498" font-size="21" fill="#F3EEE3">+91 90160 02198</text>
+      <text class="sans k" x="1050" y="1464">WHATSAPP</text>
+      <text class="serif" x="1050" y="1498" font-size="21" fill="#F3EEE3">+91 70439 00697</text>
+    </g>
+
+    <!-- ============ CLOSING ============ -->
+    <rect x="0" y="1540" width="1200" height="1" fill="#D4AF6A" fill-opacity="0.18"/>
+    <text class="serif" x="600" y="1610" text-anchor="middle" font-size="56" fill="#D4AF6A" fill-opacity="0.35">“</text>
+    <text class="serif" x="600" y="1650" text-anchor="middle" font-size="30" font-style="italic" fill="#F3EEE3">One group. Every solution.</text>
+    <rect class="shine" x="450" y="1678" width="300" height="1" fill="url(#line)"/>
+    <text class="sans" x="600" y="1712" text-anchor="middle" font-size="12" letter-spacing="6" fill="#8E8A80">WHITEHEAVEN GROUP</text>
+    <g stroke="#D4AF6A" stroke-opacity="0.5" fill="none" stroke-width="1.2">
+      <path d="M30 1680V1710H60"/><path d="M1140 1710H1170V1680"/>
+    </g>
   </g>
-  <path d="M0.5 1400V22A21.5 21.5 0 0 1 22 0.5H1178A21.5 21.5 0 0 1 1199.5 22V1400" fill="none" stroke="#D4AF6A" stroke-opacity="0.25"/>
+  <rect x="0.5" y="0.5" width="1199" height="1739" rx="21.5" fill="none" stroke="#D4AF6A" stroke-opacity="0.25"/>
 </svg>
