@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.whiteheavengroup.com/"><img src="https://img.shields.io/badge/WHITEHEAVENGROUP.COM-0A0A0E?style=for-the-badge&logo=googlechrome&logoColor=D4AF6A&labelColor=0A0A0E" alt="Website" /></a>
   <a href="mailto:whiteheavengroups@gmail.com"><img src="https://img.shields.io/badge/WHITEHEAVENGROUPS@GMAIL.COM-0A0A0E?style=for-the-badge&logo=gmail&logoColor=D4AF6A&labelColor=0A0A0E" alt="Email" /></a>
-  <a href="tel:+917043900697"><img src="https://img.shields.io/badge/+91%2070439%2000697-0A0A0E?style=for-the-badge&logo=whatsapp&logoColor=D4AF6A&labelColor=0A0A0E" alt="Phone" /></a>
+  <a href="tel:+919016002198"><img src="https://img.shields.io/badge/+919016002198-0A0A0E?style=for-the-badge&logo=whatsapp&logoColor=D4AF6A&labelColor=0A0A0E" alt="Phone" /></a>
 </p>
 
 <br/>
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <sub>📞 +91 70439 00697 &nbsp;·&nbsp; +91 90160 02198 &nbsp;&nbsp;|&nbsp;&nbsp; 📍 Rajkot, Gujarat, India</sub>
+  <sub>📞 +91 90160 02198 &nbsp;·&nbsp; +91 70439 00697 &nbsp;&nbsp;|&nbsp;&nbsp; 📍 Rajkot, Gujarat, India</sub>
 </p>
 
 <p align="center">
