@@ -1,4 +1,4 @@
-## Hi 👋, We're Whiteheaven Group
+# Hi 👋, We're Whiteheaven Group
 
 - 👀 **One Group. Six Businesses:** Based in **Rajkot, Gujarat, India**, we unite **E-commerce, Technologies, FMCG, Events & Exhibitions, Interior & Furniture, and Corporate Gifting** under one roof.
 - 🚀 **End-to-End Solutions:** From **online store setup, custom software, web & mobile apps, and AI automation** to **FMCG supply, corporate events, turnkey interiors, and branded gifting**, we deliver complete **B2B & B2C** execution.
