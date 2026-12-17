@@ -19,14 +19,12 @@
 
 ## Our Businesses
 
-| | Business | What We Do |
-|:-:|---|---|
-| 🛒 | **E-commerce** | Online store setup, D2C brand building and marketplace management |
-| 💻 | **Technologies** | Custom software, web &amp; mobile apps and AI automation |
-| 📦 | **FMCG** | FMCG supply and retail distribution |
-| 🎪 | **Events &amp; Exhibitions** | Corporate events and exhibition stalls |
-| 🛋️ | **Interior &amp; Furniture** | Turnkey office &amp; showroom interiors |
-| 🎁 | **Corporate Gifting** | Branded gifting and curated client hampers |
+- 🛒 **E-commerce:** Online store setup, D2C brand building and marketplace management.
+- 💻 **Technologies:** Custom software, web & mobile apps and AI automation.
+- 📦 **FMCG:** FMCG supply and retail distribution.
+- 🎪 **Events & Exhibitions:** Corporate events and exhibition stalls.
+- 🛋️ **Interior & Furniture:** Turnkey office & showroom interiors.
+- 🎁 **Corporate Gifting:** Branded gifting and curated client hampers.
 
 ## Why Whiteheaven Group
 
