@@ -91,54 +91,54 @@
     <text class="sans label" x="600" y="600" text-anchor="middle">THE GROUP</text>
     <text class="serif" x="600" y="646" text-anchor="middle" font-size="36" fill="#F3EEE3">Six Businesses. One Standard.</text>
 
-    <g class="fade d5" transform="translate(45 690)">
+    <g transform="translate(45 690)"><g class="fade d5">
       <rect width="350" height="200" rx="16" fill="url(#card)" stroke="#D4AF6A" stroke-opacity="0.22"/>
       <rect class="bar" x="30" y="0" width="120" height="2" fill="url(#accent)"/>
       <text class="serif num" x="30" y="68">01</text>
       <text class="serif title" x="30" y="118">E-commerce</text>
       <text class="sans desc" x="30" y="152">Online store setup, D2C brand</text>
       <text class="sans desc" x="30" y="175">building &amp; marketplace management</text>
-    </g>
-    <g class="fade d6" transform="translate(425 690)">
+    </g></g>
+    <g transform="translate(425 690)"><g class="fade d6">
       <rect width="350" height="200" rx="16" fill="url(#card)" stroke="#D4AF6A" stroke-opacity="0.22"/>
       <rect class="bar" x="30" y="0" width="120" height="2" fill="url(#accent)"/>
       <text class="serif num" x="30" y="68">02</text>
       <text class="serif title" x="30" y="118">Technologies</text>
       <text class="sans desc" x="30" y="152">Custom software, web &amp; mobile</text>
       <text class="sans desc" x="30" y="175">apps and AI automation</text>
-    </g>
-    <g class="fade d7" transform="translate(805 690)">
+    </g></g>
+    <g transform="translate(805 690)"><g class="fade d7">
       <rect width="350" height="200" rx="16" fill="url(#card)" stroke="#D4AF6A" stroke-opacity="0.22"/>
       <rect class="bar" x="30" y="0" width="120" height="2" fill="url(#accent)"/>
       <text class="serif num" x="30" y="68">03</text>
       <text class="serif title" x="30" y="118">FMCG</text>
       <text class="sans desc" x="30" y="152">FMCG supply and</text>
       <text class="sans desc" x="30" y="175">retail distribution</text>
-    </g>
-    <g class="fade d6" transform="translate(45 920)">
+    </g></g>
+    <g transform="translate(45 920)"><g class="fade d6">
       <rect width="350" height="200" rx="16" fill="url(#card)" stroke="#D4AF6A" stroke-opacity="0.22"/>
       <rect class="bar" x="30" y="0" width="120" height="2" fill="url(#accent)"/>
       <text class="serif num" x="30" y="68">04</text>
       <text class="serif title" x="30" y="118">Events &amp; Exhibitions</text>
       <text class="sans desc" x="30" y="152">Corporate events and</text>
       <text class="sans desc" x="30" y="175">exhibition stalls</text>
-    </g>
-    <g class="fade d7" transform="translate(425 920)">
+    </g></g>
+    <g transform="translate(425 920)"><g class="fade d7">
       <rect width="350" height="200" rx="16" fill="url(#card)" stroke="#D4AF6A" stroke-opacity="0.22"/>
       <rect class="bar" x="30" y="0" width="120" height="2" fill="url(#accent)"/>
       <text class="serif num" x="30" y="68">05</text>
       <text class="serif title" x="30" y="118">Interior &amp; Furniture</text>
       <text class="sans desc" x="30" y="152">Turnkey office &amp;</text>
       <text class="sans desc" x="30" y="175">showroom interiors</text>
-    </g>
-    <g class="fade d8" transform="translate(805 920)">
+    </g></g>
+    <g transform="translate(805 920)"><g class="fade d8">
       <rect width="350" height="200" rx="16" fill="url(#card)" stroke="#D4AF6A" stroke-opacity="0.22"/>
       <rect class="bar" x="30" y="0" width="120" height="2" fill="url(#accent)"/>
       <text class="serif num" x="30" y="68">06</text>
       <text class="serif title" x="30" y="118">Corporate Gifting</text>
       <text class="sans desc" x="30" y="152">Branded gifting and</text>
       <text class="sans desc" x="30" y="175">curated client hampers</text>
-    </g>
+    </g></g>
 
     <!-- ============ PROMISE ============ -->
     <rect x="80" y="1170" width="1040" height="1" fill="url(#line)" opacity="0.35"/>
