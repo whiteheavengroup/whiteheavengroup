@@ -1,44 +1,37 @@
-<h1 align="center">Whiteheaven Group</h1>
-
 <p align="center">
-  <b>One Group. Six Businesses. Every Solution.</b><br/>
-  E-commerce · Technologies · FMCG · Events &amp; Exhibitions · Interior &amp; Furniture · Corporate Gifting
+  <a href="https://www.whiteheavengroup.com/">
+    <img src="./assets/header.svg" width="100%" alt="Whiteheaven Group: One Group. Six Businesses. Every Solution." />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://www.whiteheavengroup.com/"><img src="https://img.shields.io/badge/Website-whiteheavengroup.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="mailto:whiteheavengroups@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Us-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Based%20in-Rajkot%2C%20India-2E7D32?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <a href="https://www.whiteheavengroup.com/"><img src="https://img.shields.io/badge/WHITEHEAVENGROUP.COM-0A0A0E?style=for-the-badge&logo=googlechrome&logoColor=D4AF6A&labelColor=0A0A0E" alt="Website" /></a>
+  <a href="mailto:whiteheavengroups@gmail.com"><img src="https://img.shields.io/badge/WHITEHEAVENGROUPS@GMAIL.COM-0A0A0E?style=for-the-badge&logo=gmail&logoColor=D4AF6A&labelColor=0A0A0E" alt="Email" /></a>
+  <a href="tel:+917043900697"><img src="https://img.shields.io/badge/+91%2070439%2000697-0A0A0E?style=for-the-badge&logo=whatsapp&logoColor=D4AF6A&labelColor=0A0A0E" alt="Phone" /></a>
 </p>
 
----
+<br/>
 
-## About Us
+<p align="center">
+  <i>Whiteheaven Group is a multi-business group from Rajkot, Gujarat, India.<br/>
+  We bring six specialised businesses under one roof and deliver complete B2B &amp; B2C solutions,<br/>
+  from planning and coordination to delivery and ongoing support.</i>
+</p>
 
-**Whiteheaven Group** is a multi-business group based in **Rajkot, Gujarat, India**. We bring six specialised businesses under one roof to deliver complete **B2B & B2C** solutions, from planning and coordination to delivery and ongoing support.
+<br/>
 
-## Our Businesses
+<p align="center">
+  <img src="./assets/businesses.svg" width="100%" alt="Our six businesses: E-commerce, Technologies, FMCG, Events &amp; Exhibitions, Interior &amp; Furniture, Corporate Gifting" />
+</p>
 
-- 🛒 **E-commerce:** Online store setup, D2C brand building and marketplace management.
-- 💻 **Technologies:** Custom software, web & mobile apps and AI automation.
-- 📦 **FMCG:** FMCG supply and retail distribution.
-- 🎪 **Events & Exhibitions:** Corporate events and exhibition stalls.
-- 🛋️ **Interior & Furniture:** Turnkey office & showroom interiors.
-- 🎁 **Corporate Gifting:** Branded gifting and curated client hampers.
+<p align="center">
+  <img src="./assets/promise.svg" width="100%" alt="Why Whiteheaven Group: One brief, six teams. End-to-end execution. B2B &amp; B2C expertise." />
+</p>
 
-## Why Whiteheaven Group
+<p align="center">
+  <sub>📞 +91 70439 00697 &nbsp;·&nbsp; +91 90160 02198 &nbsp;&nbsp;|&nbsp;&nbsp; 📍 Rajkot, Gujarat, India</sub>
+</p>
 
-- **One Brief, Six Teams:** No juggling multiple vendors. You work with one dedicated point of contact.
-- **End-to-End Execution:** We handle every stage, from planning and coordination to delivery and support.
-- **B2B &amp; B2C Expertise:** Solutions built for businesses and consumers alike.
-
-## Get in Touch
-
-- 🌐 **Website:** [whiteheavengroup.com](https://www.whiteheavengroup.com/)
-- 📧 **Email:** [whiteheavengroups@gmail.com](mailto:whiteheavengroups@gmail.com)
-- 📞 **Phone:** +91 70439 00697 · +91 90160 02198
-- 📍 **Location:** Rajkot, Gujarat, India
-
----
-
-<p align="center"><i>"One group. Every solution."</i></p>
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="One group. Every solution." />
+</p>
