@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="One group. Every solution. Whiteheaven Group.">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4AF6A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#D4AF6A"/>
+      <stop offset="1" stop-color="#D4AF6A" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="shape"><path d="M0 0H1200V188A22 22 0 0 1 1178 210H22A22 22 0 0 1 0 188Z"/></clipPath>
+  </defs>
+  <style>
+    .serif { font-family: 'Didot', 'Bodoni 72', 'Playfair Display', Georgia, 'Times New Roman', serif; }
+    .sans { font-family: 'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .shine { animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
+  </style>
+  <g clip-path="url(#shape)">
+    <rect width="1200" height="210" fill="#0C0C11"/>
+    <rect x="0" y="0" width="1200" height="1" fill="#D4AF6A" fill-opacity="0.18"/>
+    <text class="serif" x="600" y="70" text-anchor="middle" font-size="56" fill="#D4AF6A" fill-opacity="0.35">“</text>
+    <text class="serif" x="600" y="110" text-anchor="middle" font-size="30" font-style="italic" fill="#F3EEE3">One group. Every solution.</text>
+    <rect class="shine" x="450" y="138" width="300" height="1" fill="url(#line)"/>
+    <text class="sans" x="600" y="172" text-anchor="middle" font-size="12" letter-spacing="6" fill="#8E8A80">WHITEHEAVEN GROUP</text>
+    <g stroke="#D4AF6A" stroke-opacity="0.5" fill="none" stroke-width="1.2">
+      <path d="M30 150V180H60"/><path d="M1140 180H1170V150"/>
+    </g>
+  </g>
+  <path d="M0.5 0V188A21.5 21.5 0 0 0 22 209.5H1178A21.5 21.5 0 0 0 1199.5 188V0" fill="none" stroke="#D4AF6A" stroke-opacity="0.25"/>
+</svg>

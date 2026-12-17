@@ -1,7 +1,1 @@
-<p align="center"><a href="https://www.whiteheavengroup.com/"><img src="./assets/main.svg?v=4" width="100%" alt="Whiteheaven Group: One Group. Six Businesses. Every Solution. Website whiteheavengroup.com, email whiteheavengroups@gmail.com, WhatsApp +91 90160 02198 and +91 70439 00697." /></a></p>
-
-<p align="center">
-  <a href="mailto:whiteheavengroups@gmail.com">✉️ Email</a> &nbsp;·&nbsp;
-  <a href="https://wa.me/919016002198">💬 WhatsApp +91 90160 02198</a> &nbsp;·&nbsp;
-  <a href="https://wa.me/917043900697">💬 WhatsApp +91 70439 00697</a>
-</p>
+<p align="center"><a><img src="./assets/main.svg?v=5" width="100%" align="top" alt="Whiteheaven Group: One Group. Six Businesses. Every Solution." /></a><br/><a href="https://www.whiteheavengroup.com/"><img src="./assets/contact-web.svg" width="25%" align="top" alt="Website: whiteheavengroup.com" /></a><a href="mailto:whiteheavengroups@gmail.com"><img src="./assets/contact-email.svg" width="25%" align="top" alt="Email: whiteheavengroups@gmail.com" /></a><a href="https://wa.me/919016002198"><img src="./assets/contact-wa1.svg" width="25%" align="top" alt="WhatsApp: +91 90160 02198" /></a><a href="https://wa.me/917043900697"><img src="./assets/contact-wa2.svg" width="25%" align="top" alt="WhatsApp: +91 70439 00697" /></a><br/><a><img src="./assets/end.svg?v=5" width="100%" align="top" alt="One group. Every solution." /></a></p>

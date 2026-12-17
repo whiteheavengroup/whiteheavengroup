@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="130" viewBox="0 0 300 130" role="img" aria-label="EMAIL: whiteheavengroups@gmail.com">
+  <defs>
+    <linearGradient id="v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D4AF6A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#D4AF6A" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#D4AF6A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .serif { font-family: 'Didot', 'Bodoni 72', 'Playfair Display', Georgia, 'Times New Roman', serif; }
+    .sans { font-family: 'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  </style>
+  <rect width="300" height="130" fill="#0C0C11"/>
+  <rect x="0" y="0" width="300" height="1" fill="#D4AF6A" fill-opacity="0.18"/>
+  <rect x="299" y="30" width="1" height="70" fill="url(#v)"/>
+  <text class="sans" x="150" y="54" text-anchor="middle" font-size="12" letter-spacing="5" fill="#D4AF6A">EMAIL</text>
+  <text class="serif" x="150" y="88" text-anchor="middle" font-size="16" fill="#F3EEE3">whiteheavengroups@gmail.com</text>
+</svg>
