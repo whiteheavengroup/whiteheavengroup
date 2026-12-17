@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1400" viewBox="0 0 1200 1400" role="img" aria-label="Whiteheaven Group. One Group. Six Businesses. Every Solution. E-commerce, Technologies, FMCG, Events and Exhibitions, Interior and Furniture, Corporate Gifting.">
+  <defs>
+    <radialGradient id="glow" cx="600" cy="170" r="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D4AF6A" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#D4AF6A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9C7A3C"/>
+      <stop offset="0.35" stop-color="#E9D29C"/>
+      <stop offset="0.5" stop-color="#FFF4D6"/>
+      <stop offset="0.65" stop-color="#E9D29C"/>
+      <stop offset="1" stop-color="#9C7A3C"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4AF6A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#D4AF6A"/>
+      <stop offset="1" stop-color="#D4AF6A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="vline" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D4AF6A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#D4AF6A" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#D4AF6A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16161E"/>
+      <stop offset="1" stop-color="#101016"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4AF6A"/>
+      <stop offset="1" stop-color="#D4AF6A" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="shape"><path d="M0 22A22 22 0 0 1 22 0H1178A22 22 0 0 1 1200 22V1400H0Z"/></clipPath>
+  </defs>
+  <style>
+    .serif { font-family: 'Didot', 'Bodoni 72', 'Playfair Display', Georgia, 'Times New Roman', serif; }
+    .sans { font-family: 'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .fade { animation: fade 1.4s ease backwards; }
+    .d1 { animation-delay: .1s } .d2 { animation-delay: .5s } .d3 { animation-delay: .9s } .d4 { animation-delay: 1.3s }
+    .d5 { animation-delay: 1.5s } .d6 { animation-delay: 1.65s } .d7 { animation-delay: 1.8s } .d8 { animation-delay: 1.95s }
+    @keyframes fade { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+    .ring { transform-origin: 600px 160px; animation: spin 60s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    .bar { animation: grow 1.6s ease backwards; transform-box: fill-box; }
+    @keyframes grow { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+    .label { fill: #D4AF6A; font-size: 13px; letter-spacing: 6px; }
+    .num { fill: #D4AF6A; font-size: 40px; }
+    .title { fill: #F3EEE3; font-size: 24px; }
+    .desc { fill: #A29E94; font-size: 16px; }
+    .k { fill: #D4AF6A; font-size: 12px; letter-spacing: 5px; }
+    .t { fill: #F3EEE3; font-size: 26px; }
+  </style>
+
+  <g clip-path="url(#shape)">
+    <rect width="1200" height="1400" fill="#0C0C11"/>
+    <rect width="1200" height="400" fill="url(#glow)"/>
+
+    <g class="ring" fill="none" stroke="#D4AF6A">
+      <circle cx="600" cy="160" r="150" stroke-opacity="0.10"/>
+      <circle cx="600" cy="160" r="210" stroke-opacity="0.06" stroke-dasharray="2 10"/>
+    </g>
+
+    <g stroke="#D4AF6A" stroke-opacity="0.5" fill="none" stroke-width="1.2">
+      <path d="M30 60V30H60"/><path d="M1140 30H1170V60"/>
+    </g>
+
+    <!-- ============ HEADER ============ -->
+    <text class="serif fade d1" x="600" y="160" text-anchor="middle" font-size="86" letter-spacing="12" fill="url(#gold)">WHITEHEAVEN</text>
+    <g class="fade d2">
+      <rect x="400" y="192" width="400" height="1" fill="url(#line)"/>
+      <rect x="595" y="187.5" width="10" height="10" transform="rotate(45 600 192.5)" fill="#0C0C11" stroke="#D4AF6A"/>
+      <text class="sans" x="600" y="232" text-anchor="middle" font-size="16" letter-spacing="14" fill="#EDE6D6">GROUP</text>
+    </g>
+    <g class="fade d3">
+      <text class="serif" x="600" y="290" text-anchor="middle" font-size="25" font-style="italic" fill="#EDE6D6">One Group. Six Businesses. Every Solution.</text>
+      <text class="sans" x="600" y="332" text-anchor="middle" font-size="12.5" letter-spacing="3.2" fill="#8E8A80">E-COMMERCE   ·   TECHNOLOGIES   ·   FMCG   ·   EVENTS &amp; EXHIBITIONS   ·   INTERIOR &amp; FURNITURE   ·   CORPORATE GIFTING</text>
+    </g>
+
+    <!-- ============ ABOUT ============ -->
+    <rect x="80" y="380" width="1040" height="1" fill="url(#line)" opacity="0.35"/>
+    <g class="fade d4 sans" text-anchor="middle" font-size="18" font-style="italic" fill="#BDB8AC">
+      <text x="600" y="430">Whiteheaven Group is a multi-business group from Rajkot, Gujarat, India.</text>
+      <text x="600" y="460">We bring six specialised businesses under one roof and deliver complete B2B &amp; B2C solutions,</text>
+      <text x="600" y="490">from planning and coordination to delivery and ongoing support.</text>
+    </g>
+    <rect x="80" y="540" width="1040" height="1" fill="url(#line)" opacity="0.35"/>
+
+    <!-- ============ BUSINESSES ============ -->
+    <text class="sans label" x="600" y="600" text-anchor="middle">THE GROUP</text>
+    <text class="serif" x="600" y="646" text-anchor="middle" font-size="36" fill="#F3EEE3">Six Businesses. One Standard.</text>
+
+    <g class="fade d5" transform="translate(45 690)">
+      <rect width="350" height="200" rx="16" fill="url(#card)" stroke="#D4AF6A" stroke-opacity="0.22"/>
+      <rect class="bar" x="30" y="0" width="120" height="2" fill="url(#accent)"/>
+      <text class="serif num" x="30" y="68">01</text>
+      <text class="serif title" x="30" y="118">E-commerce</text>
+      <text class="sans desc" x="30" y="152">Online store setup, D2C brand</text>
+      <text class="sans desc" x="30" y="175">building &amp; marketplace management</text>
+    </g>
+    <g class="fade d6" transform="translate(425 690)">
+      <rect width="350" height="200" rx="16" fill="url(#card)" stroke="#D4AF6A" stroke-opacity="0.22"/>
+      <rect class="bar" x="30" y="0" width="120" height="2" fill="url(#accent)"/>
+      <text class="serif num" x="30" y="68">02</text>
+      <text class="serif title" x="30" y="118">Technologies</text>
+      <text class="sans desc" x="30" y="152">Custom software, web &amp; mobile</text>
+      <text class="sans desc" x="30" y="175">apps and AI automation</text>
+    </g>
+    <g class="fade d7" transform="translate(805 690)">
+      <rect width="350" height="200" rx="16" fill="url(#card)" stroke="#D4AF6A" stroke-opacity="0.22"/>
+      <rect class="bar" x="30" y="0" width="120" height="2" fill="url(#accent)"/>
+      <text class="serif num" x="30" y="68">03</text>
+      <text class="serif title" x="30" y="118">FMCG</text>
+      <text class="sans desc" x="30" y="152">FMCG supply and</text>
+      <text class="sans desc" x="30" y="175">retail distribution</text>
+    </g>
+    <g class="fade d6" transform="translate(45 920)">
+      <rect width="350" height="200" rx="16" fill="url(#card)" stroke="#D4AF6A" stroke-opacity="0.22"/>
+      <rect class="bar" x="30" y="0" width="120" height="2" fill="url(#accent)"/>
+      <text class="serif num" x="30" y="68">04</text>
+      <text class="serif title" x="30" y="118">Events &amp; Exhibitions</text>
+      <text class="sans desc" x="30" y="152">Corporate events and</text>
+      <text class="sans desc" x="30" y="175">exhibition stalls</text>
+    </g>
+    <g class="fade d7" transform="translate(425 920)">
+      <rect width="350" height="200" rx="16" fill="url(#card)" stroke="#D4AF6A" stroke-opacity="0.22"/>
+      <rect class="bar" x="30" y="0" width="120" height="2" fill="url(#accent)"/>
+      <text class="serif num" x="30" y="68">05</text>
+      <text class="serif title" x="30" y="118">Interior &amp; Furniture</text>
+      <text class="sans desc" x="30" y="152">Turnkey office &amp;</text>
+      <text class="sans desc" x="30" y="175">showroom interiors</text>
+    </g>
+    <g class="fade d8" transform="translate(805 920)">
+      <rect width="350" height="200" rx="16" fill="url(#card)" stroke="#D4AF6A" stroke-opacity="0.22"/>
+      <rect class="bar" x="30" y="0" width="120" height="2" fill="url(#accent)"/>
+      <text class="serif num" x="30" y="68">06</text>
+      <text class="serif title" x="30" y="118">Corporate Gifting</text>
+      <text class="sans desc" x="30" y="152">Branded gifting and</text>
+      <text class="sans desc" x="30" y="175">curated client hampers</text>
+    </g>
+
+    <!-- ============ PROMISE ============ -->
+    <rect x="80" y="1170" width="1040" height="1" fill="url(#line)" opacity="0.35"/>
+    <text class="sans label" x="600" y="1222" text-anchor="middle">THE WHITEHEAVEN PROMISE</text>
+    <rect x="400" y="1250" width="1" height="130" fill="url(#vline)"/>
+    <rect x="800" y="1250" width="1" height="130" fill="url(#vline)"/>
+    <g text-anchor="middle">
+      <text class="sans k" x="200" y="1268">I</text>
+      <text class="serif t" x="200" y="1310">One Brief, Six Teams</text>
+      <text class="sans desc" x="200" y="1344">No juggling vendors. One dedicated</text>
+      <text class="sans desc" x="200" y="1367">point of contact throughout.</text>
+
+      <text class="sans k" x="600" y="1268">II</text>
+      <text class="serif t" x="600" y="1310">End-to-End Execution</text>
+      <text class="sans desc" x="600" y="1344">From planning and coordination</text>
+      <text class="sans desc" x="600" y="1367">to delivery and ongoing support.</text>
+
+      <text class="sans k" x="1000" y="1268">III</text>
+      <text class="serif t" x="1000" y="1310">B2B &amp; B2C Expertise</text>
+      <text class="sans desc" x="1000" y="1344">Solutions built for businesses</text>
+      <text class="sans desc" x="1000" y="1367">and consumers alike.</text>
+    </g>
+  </g>
+  <path d="M0.5 1400V22A21.5 21.5 0 0 1 22 0.5H1178A21.5 21.5 0 0 1 1199.5 22V1400" fill="none" stroke="#D4AF6A" stroke-opacity="0.25"/>
+</svg>
